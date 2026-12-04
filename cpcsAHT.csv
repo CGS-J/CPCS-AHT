@@ -1,4 +1,4 @@
 LOB,Supervisor,Handled Calls ,AHT seconds,ACW Ave,Hold Ave,Transfer rate%,Occupancy%
-CPCS,"Navarra, Mark Debby",425,401,42,61,2.59%,68.49%
-CPCS,"Molina, Schubert Jr.",211,491,36,101,1.42%,70.35%
-CPCS,Grand Total,636,431,40,69,2.20%,69.18%
+CPCS,"Navarra, Mark Debby",63,454,41,71,4.76%,68.13%
+CPCS,"Molina, Schubert Jr.",43,397,37,--,2.33%,61.91%
+CPCS,Grand Total,106,431,39,71,3.77%,65.67%
