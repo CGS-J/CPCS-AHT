@@ -1,19 +1,15 @@
 ﻿LOB,Supervisor,Name ,Handled Calls ,AHT seconds,ACW Ave,Hold Ave,Transfer rate%,
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",7,482,31,,0.00%,60.99%
-CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",7,474,44,,0.00%,53.08%
-CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",7,414,38,,14.29%,57.69%
-CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",5,381,44,,0.00%,54.25%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",5,286,44,,0.00%,28.63%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",6,275,44,,0.00%,58.06%
-CPCS,"Navarra, Mark Debby","Judicpa, Judegin",8,252,44,,0.00%,54.20%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",5,688,42,60,0.00%,49.86%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",4,685,44,,0.00%,50.36%
-CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",2,500,44,,0.00%,54.75%
-CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",14,290,41,,7.14%,41.48%
+CPCS,"Navarra, Mark Debby","Jordan, Mary Beth",9,488,44,,0.00%,55.28%
+CPCS,"Navarra, Mark Debby","Guimaray, Bonna Mae",9,485,39,,11.11%,61.22%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",10,438,35,,0.00%,53.73%
+CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",7,435,44,,0.00%,57.32%
+CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",8,354,44,,0.00%,62.09%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",9,339,44,,0.00%,36.18%
+CPCS,"Navarra, Mark Debby","Judicpa, Judegin",12,219,40,1,8.33%,42.80%
+CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",5,175,44,,0.00%,28.67%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",9,697,41,60,0.00%,56.59%
+CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",4,599,44,,0.00%,60.15%
+CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",3,561,16,,0.00%,51.28%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",6,536,44,,0.00%,41.81%
 CPCS,"Molina, Schubert Jr.","Gador, George II",11,288,21,2,0.00%,41.22%
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
+CPCS,"Molina, Schubert Jr.","Caldera, Ann Khrysta",15,274,41,,6.67%,41.84%
