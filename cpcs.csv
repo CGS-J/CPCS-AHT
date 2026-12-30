@@ -1,22 +1,24 @@
 ﻿LOB,Supervisor,Name ,Handled Calls ,AHT seconds,ACW Ave,Hold Ave,Transfer rate%,
-CPCS,"Navarra, Mark Debby","Laida, Shawfiel Hope",10,911,44,46,0.00%,90.91%
-CPCS,"Navarra, Mark Debby","Velez, Jastine Marie",10,802,44,106,0.00%,82.09%
-CPCS,"Navarra, Mark Debby","Segubre, Markangelo",12,685,40,,8.33%,55.20%
-CPCS,"Navarra, Mark Debby","Villan, Anna Mae",12,674,44,87,0.00%,76.20%
-CPCS,"Navarra, Mark Debby","Gimenez, Dylan Gaelle",11,519,44,,0.00%,62.88%
-CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",23,412,44,,0.00%,76.65%
-CPCS,"Navarra, Mark Debby","Camarino, Mark",35,377,43,48,2.86%,83.69%
-CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",30,373,40,,0.00%,90.66%
-CPCS,"Navarra, Mark Debby","Sanchez, Roderick",37,359,43,,2.70%,78.08%
-CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",42,329,40,,0.00%,74.60%
+CPCS,"Navarra, Mark Debby","Laida, Shawfiel Hope",15,867,44,80,0.00%,88.92%
+CPCS,"Navarra, Mark Debby","Velez, Jastine Marie",12,759,44,106,0.00%,81.19%
+CPCS,"Navarra, Mark Debby","Segubre, Markangelo",19,646,42,,5.26%,60.73%
+CPCS,"Navarra, Mark Debby","Villan, Anna Mae",17,637,44,87,0.00%,72.27%
+CPCS,"Navarra, Mark Debby","Gimenez, Dylan Gaelle",17,532,44,72,0.00%,59.71%
+CPCS,"Navarra, Mark Debby","Noblezada, Chriz Vincent",38,375,41,,0.00%,88.46%
+CPCS,"Navarra, Mark Debby","Camarino, Mark",50,368,43,48,2.00%,83.92%
+CPCS,"Navarra, Mark Debby","Ciasico, Mary April Shaine",53,360,41,,0.00%,76.83%
+CPCS,"Navarra, Mark Debby","Sanchez, Roderick",54,342,43,,1.85%,78.20%
+CPCS,"Navarra, Mark Debby","Balcena, Riesel Liberty Rose",41,336,44,,0.00%,78.21%
 CPCS,"Navarra, Mark Debby","Pajotagana, Champhagne",10,252,31,,0.00%,67.01%
 CPCS,"Navarra, Mark Debby","Baumbad, Joshua",3,203,44,,0.00%,100.00%
 CPCS,"Navarra, Mark Debby","Judicpa, Judegin",4,153,44,,0.00%,100.00%
-CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",16,759,44,,0.00%,87.64%
-CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",18,645,44,,0.00%,86.57%
-CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",21,568,44,,0.00%,87.79%
-CPCS,"Molina, Schubert Jr.","Galvez, Christian",19,537,42,,5.26%,87.08%
-CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",18,495,27,,16.67%,88.81%
-CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",22,472,42,75,4.55%,70.91%
-CPCS,"Molina, Schubert Jr.","Gador, George II",22,376,17,,0.00%,66.08%
-CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",10,364,1,,0.00%,68.38%
+CPCS,"Molina, Schubert Jr.","Sirame, Kevin John",22,778,44,,0.00%,89.44%
+CPCS,"Molina, Schubert Jr.","Zerrudo, Jeserelle Jason",22,690,44,,0.00%,87.02%
+CPCS,"Molina, Schubert Jr.","Hermogenes, Benedict",32,508,44,,0.00%,86.47%
+CPCS,"Molina, Schubert Jr.","Galvez, Christian",32,503,43,,3.13%,86.43%
+CPCS,"Molina, Schubert Jr.","Alob, Rheshane Marie",26,482,27,,11.54%,85.87%
+CPCS,"Molina, Schubert Jr.","Rebarbas, Lawrence Christian",32,458,43,78,3.13%,73.82%
+CPCS,"Molina, Schubert Jr.","Tiburan, Swinny",3,366,44,,0.00%,97.69%
+CPCS,"Molina, Schubert Jr.","Cabangal, Ariel",12,351,1,,0.00%,71.43%
+CPCS,"Molina, Schubert Jr.","Gador, George II",39,336,19,,7.69%,69.81%
+CPCS,"Molina, Schubert Jr.","Laguda, Jason",4,261,12,,25.00%,96.05%
